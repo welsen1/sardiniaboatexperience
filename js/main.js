@@ -68,12 +68,28 @@
       `Date: ${f.get("date") || "-"}\n` +
       `Guests: ${f.get("guests")}\n\n` +
       `${f.get("message") || ""}`;
+    let href = "";
     if (via === "mail" && SITE.email) {
-      location.href = `mailto:${SITE.email}?subject=${encodeURIComponent("Sardinia Boat Experience – request")}&body=${encodeURIComponent(text)}`;
+      href = `mailto:${SITE.email}?subject=${encodeURIComponent("Sardinia Boat Experience – request")}&body=${encodeURIComponent(text)}`;
+      try { location.href = href; } catch (err) {}
     } else if (SITE.whatsapp) {
-      window.open(wa(text), "_blank", "noopener");
-    } else {
-      alert("Contact details are not configured yet (js/content.js).");
+      href = wa(text);
+      try { window.open(href, "_blank", "noopener"); } catch (err) {}
+    }
+    if (href) {
+      // Fallback link, in case the browser blocked the automatic opening
+      let box = $("#formFallback");
+      if (!box) {
+        box = document.createElement("p");
+        box.id = "formFallback";
+        box.className = "form__fallback";
+        e.target.append(box);
+      }
+      box.textContent = t("form.fallback") || "Nothing opened? Tap here:";
+      const a = document.createElement("a");
+      a.href = href; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = via === "mail" ? SITE.email : "WhatsApp";
+      box.append(" ", a);
     }
   });
 

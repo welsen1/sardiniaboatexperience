@@ -94,6 +94,7 @@ window.REVIEWS = [
    English is written directly in index.html.                          */
 window.I18N = {
   en: {
+    "form.fallback": "Nothing opened? Tap here:",
     "nav.tour": "Boat trips",
     "gal.more": "Show more photos",
     "about.badge2": "recommended",
@@ -113,6 +114,7 @@ window.I18N = {
     "cat.cta": "Ask for your catamaran day", "cat.opt": "Catamaran tour"
   },
   de: {
+    "form.fallback": "Es hat sich nichts geöffnet? Hier tippen:",
     "about.hello": "Ciao! Wir sind Tommaso & Giulia.",
     "trips.eyebrow": "Bootstouren rund um Sardinien",
     "trips.title": "Jeder Trip wird individuell geplant – nur für dich.",
@@ -178,6 +180,7 @@ window.I18N = {
     "foot.imprint": "Impressum", "foot.privacy": "Datenschutz"
   },
   it: {
+    "form.fallback": "Non si è aperto nulla? Tocca qui:",
     "about.hello": "Ciao! Siamo Tommaso e Giulia.",
     "trips.eyebrow": "Gite in barca in tutta la Sardegna",
     "trips.title": "Ogni gita è organizzata su misura – solo per te.",
