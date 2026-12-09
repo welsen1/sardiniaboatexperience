@@ -26,7 +26,14 @@ window.GALLERY = [
   { src: "assets/img/island-aerial.jpg", size: "wide" },
   { src: "assets/img/catamarans.jpg" },
   { src: "assets/img/bay-aerial.jpg", size: "wide" },
-  { src: "assets/img/horse-2.jpg" }
+  { src: "assets/img/horse-2.jpg" },
+  { src: "assets/img/powercat-beach.jpg", size: "tall" },
+  { src: "assets/img/cat-sail.jpg", size: "tall" },
+  { src: "assets/img/cook-malloreddus.jpg" },
+  { src: "assets/img/cat-platter.jpg", size: "wide" },
+  { src: "assets/img/cook-tiramisu.jpg" },
+  { src: "assets/img/cook-house.jpg" },
+  { src: "assets/img/catamaran.jpg", size: "wide" }
   // Videos: { src: "assets/video/name.mp4", size: "tall" }
 ];
 
