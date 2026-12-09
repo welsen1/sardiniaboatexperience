@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sardinia Boat Experience – Authentic boat days with locals</title>
+  <meta name="description" content="A small team of locals on Sardinia. We organise authentic boat trips and unforgettable experiences around the island – away from the crowds.">
+  <meta property="og:title" content="Sardinia Boat Experience">
+  <meta property="og:description" content="Experience Sardinia from the water – with locals who know every hidden cove.">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛵</text></svg>">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="logo">Sardinia<span>Boat Experience</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about" data-i18n="nav.about">About us</a>
+      <a href="#experiences" data-i18n="nav.experiences">Experiences</a>
+      <a href="#gallery" data-i18n="nav.gallery">Impressions</a>
+      <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+      <a href="#contact" class="btn btn--small" data-i18n="nav.contact">Plan your day</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="en" class="is-active">EN</button>
+      <button data-lang="de">DE</button>
+      <button data-lang="it">IT</button>
+    </div>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO: put assets/video/hero.mp4 and assets/img/hero.jpg in place -->
+  <section class="hero">
+    <video class="hero__video" autoplay muted loop playsinline poster="assets/img/hero.jpg">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__shade"></div>
+    <div class="container hero__content">
+      <p class="eyebrow eyebrow--light" data-i18n="hero.eyebrow">Made by locals · Sardinia</p>
+      <h1 data-i18n="hero.title">Sardinia, the way we know it.</h1>
+      <p class="hero__lead" data-i18n="hero.lead">You want to experience an amazing time on a boat around Sardinia and explore our beautiful island as much as possible? Reach out – we organise the whole experience for you.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn" data-i18n="hero.cta">Plan your experience</a>
+        <a href="#experiences" class="btn btn--ghost" data-i18n="hero.cta2">Discover more</a>
+      </div>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Scroll"></a>
+    <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c120 25 240 38 360 30S600 30 720 28s240 18 360 26 240 0 360-14v40H0z"/></svg>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container about__grid">
+      <div class="about__text reveal">
+        <p class="eyebrow" data-i18n="about.eyebrow">Who we are</p>
+        <h2 data-i18n="about.title">A small team of islanders – with the best connections.</h2>
+        <p data-i18n="about.p1">We were born and raised on Sardinia. We know how hard it can be to find a truly authentic, beautiful experience when the island is full of visitors.</p>
+        <p data-i18n="about.p2">That's exactly why we work with hand-picked local partners – skippers, fishermen, cooks and guides we have known for years. Together we make the moments possible that you won't find in any guidebook.</p>
+        <ul class="checks">
+          <li data-i18n="about.c1">Secret spots, away from the crowds</li>
+          <li data-i18n="about.c2">Trusted local partners only</li>
+          <li data-i18n="about.c3">Everything organised – you just enjoy</li>
+        </ul>
+      </div>
+      <div class="about__media reveal">
+        <div class="photo photo--tall" style="background-image:url('assets/img/team.jpg'),var(--ph)"><span class="photo__label">team.jpg</span></div>
+        <div class="photo photo--small" style="background-image:url('assets/img/cove.jpg'),var(--ph)"><span class="photo__label">cove.jpg</span></div>
+        <div class="badge">
+          <strong data-i18n="about.badge1">100%</strong>
+          <span data-i18n="about.badge2">local</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCES -->
+  <section class="section experiences" id="experiences">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="exp.eyebrow">Experiences</p>
+        <h2 data-i18n="exp.title">Your day on the water, your way.</h2>
+        <p class="muted" data-i18n="exp.lead">Every experience is planned individually – tell us what you dream of and we'll make it happen.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('assets/img/exp-boat.jpg'),var(--ph)"><span class="photo__label">exp-boat.jpg</span></div>
+          <div class="card__body">
+            <h3 data-i18n="exp.1.t">Private boat day</h3>
+            <p data-i18n="exp.1.d">A boat just for you, your family or friends – with a local skipper who knows where the water is clearest.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('assets/img/exp-coves.jpg'),var(--ph)"><span class="photo__label">exp-coves.jpg</span></div>
+          <div class="card__body">
+            <h3 data-i18n="exp.2.t">Hidden coves & snorkelling</h3>
+            <p data-i18n="exp.2.d">Turquoise bays you can only reach by sea. Swim, snorkel and enjoy the silence.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('assets/img/exp-sunset.jpg'),var(--ph)"><span class="photo__label">exp-sunset.jpg</span></div>
+          <div class="card__body">
+            <h3 data-i18n="exp.3.t">Sunset & aperitivo</h3>
+            <p data-i18n="exp.3.d">Golden hour on the sea with Sardinian wine and local specialities on board.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__img" style="background-image:url('assets/img/exp-island.jpg'),var(--ph)"><span class="photo__label">exp-island.jpg</span></div>
+          <div class="card__body">
+            <h3 data-i18n="exp.4.t">Island experiences</h3>
+            <p data-i18n="exp.4.d">Beyond the boat: food, culture and nature with our partners all around the island.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section steps">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="steps.eyebrow">How it works</p>
+        <h2 data-i18n="steps.title">Three steps to your perfect day.</h2>
+      </div>
+      <ol class="steps__list">
+        <li class="reveal"><span>1</span><h3 data-i18n="steps.1.t">Tell us your wishes</h3><p data-i18n="steps.1.d">Dates, group size, what you love – a quick message is enough.</p></li>
+        <li class="reveal"><span>2</span><h3 data-i18n="steps.2.t">We plan everything</h3><p data-i18n="steps.2.d">We pick the right boat, route and partners and send you a personal proposal.</p></li>
+        <li class="reveal"><span>3</span><h3 data-i18n="steps.3.t">You enjoy Sardinia</h3><p data-i18n="steps.3.d">Step on board and experience the island like a local.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="gal.eyebrow">Impressions</p>
+        <h2 data-i18n="gal.title">Moments from our island.</h2>
+      </div>
+      <div class="gallery__grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="rev.eyebrow">Reviews</p>
+        <h2 data-i18n="rev.title">What our guests say.</h2>
+      </div>
+      <div class="reviews__track" id="reviewsTrack"></div>
+      <p class="reviews__more reveal"><a href="https://www.facebook.com/share/1EDT4JqFuF/" target="_blank" rel="noopener" data-i18n="rev.more">Read all reviews on Facebook →</a></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__intro reveal">
+        <p class="eyebrow eyebrow--light" data-i18n="con.eyebrow">Let's plan together</p>
+        <h2 data-i18n="con.title">Ready for your Sardinian adventure?</h2>
+        <p data-i18n="con.lead">Feel free to reach out to us – we'll get back to you personally and help you organise the whole experience.</p>
+        <div class="contact__direct">
+          <a class="pill" id="waLink" href="#" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="pill" id="mailLink" href="#">E-Mail</a>
+          <a class="pill" id="fbLink" href="#" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <form class="form reveal" id="contactForm">
+        <div class="form__row">
+          <label><span data-i18n="form.name">Name</span><input name="name" required></label>
+          <label><span data-i18n="form.date">Preferred date</span><input name="date" type="date"></label>
+        </div>
+        <div class="form__row">
+          <label><span data-i18n="form.guests">Guests</span><input name="guests" type="number" min="1" value="2"></label>
+          <label><span data-i18n="form.type">Experience</span>
+            <select name="type">
+              <option data-i18n="exp.1.t">Private boat day</option>
+              <option data-i18n="exp.2.t">Hidden coves & snorkelling</option>
+              <option data-i18n="exp.3.t">Sunset & aperitivo</option>
+              <option data-i18n="exp.4.t">Island experiences</option>
+              <option data-i18n="form.other">Something else</option>
+            </select>
+          </label>
+        </div>
+        <label><span data-i18n="form.msg">Your wishes</span><textarea name="message" rows="4" data-i18n-ph="form.msgph" placeholder="Tell us what you dream of…"></textarea></label>
+        <div class="form__actions">
+          <button type="submit" class="btn" data-via="whatsapp" data-i18n="form.wa">Send via WhatsApp</button>
+          <button type="submit" class="btn btn--outline" data-via="mail" data-i18n="form.mail">Send via e-mail</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#top" class="logo logo--light">Sardinia<span>Boat Experience</span></a>
+    <p data-i18n="foot.tag">Made with love by locals on Sardinia.</p>
+    <p class="footer__small">© <span id="year"></span> Sardinia Boat Experience · <a href="#" data-i18n="foot.imprint">Imprint</a> · <a href="#" data-i18n="foot.privacy">Privacy</a></p>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.2 1.5z"/></svg>
+</a>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
