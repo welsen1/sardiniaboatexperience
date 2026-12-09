@@ -337,3 +337,6 @@ p { margin: 0 0 1em; }
 .trips__grid { grid-template-columns: repeat(4, 1fr); }
 .trips__grid .exp__tile { aspect-ratio: 3/4; }
 @media (max-width: 860px) { .trips__grid { grid-template-columns: 1fr 1fr; } }
+
+.about__text .about__hello { font-family: "Fraunces", serif; font-size: 1.35rem; font-weight: 600; color: var(--coral); margin-bottom: .4em; }
+.about__names { position: absolute; left: 16px; top: 16px; z-index: 2; background: rgba(255,255,255,.92); color: var(--sea); font-family: "Fraunces", serif; font-weight: 600; padding: 8px 16px; border-radius: 999px; box-shadow: 0 6px 18px rgba(11,57,84,.15); }

@@ -113,6 +113,7 @@ window.I18N = {
     "cat.cta": "Ask for your catamaran day", "cat.opt": "Catamaran tour"
   },
   de: {
+    "about.hello": "Ciao! Wir sind Tommaso & Giulia.",
     "trips.eyebrow": "Bootstouren rund um Sardinien",
     "trips.title": "Jeder Trip wird individuell geplant – nur für dich.",
     "trips.lead": "Vom Golf von Orosei nach La Maddalena und Tavolara bis hinüber nach Korsika: Wir planen deinen Trip gemeinsam mit dir und passen ihn an deine Wünsche, deine Gruppe und dein Tempo an.",
@@ -177,6 +178,7 @@ window.I18N = {
     "foot.imprint": "Impressum", "foot.privacy": "Datenschutz"
   },
   it: {
+    "about.hello": "Ciao! Siamo Tommaso e Giulia.",
     "trips.eyebrow": "Gite in barca in tutta la Sardegna",
     "trips.title": "Ogni gita è organizzata su misura – solo per te.",
     "trips.lead": "Dal Golfo di Orosei a La Maddalena e Tavolara, fino in Corsica: pianifichiamo la tua gita insieme a te e la adattiamo ai tuoi desideri, al tuo gruppo e ai tuoi ritmi.",
