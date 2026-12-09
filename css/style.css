@@ -305,3 +305,9 @@ p { margin: 0 0 1em; }
 .rating p { margin: 4px 0 0; color: var(--muted); font-size: 1.05rem; }
 .reviews__track { margin-top: 28px; }
 .contact__meta { margin-top: 24px; font-size: .95rem !important; opacity: .75 !important; }
+
+/* Tour photo strip */
+.tour__photos { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 16px; margin-bottom: 56px; }
+.tour__photo { aspect-ratio: 4/5; border-radius: var(--radius); background-size: cover; background-position: center; box-shadow: 0 14px 30px -20px rgba(11,57,84,.6); }
+.tour__photo:first-child { aspect-ratio: auto; }
+@media (max-width: 860px) { .tour__photos { grid-template-columns: 1fr 1fr; } .tour__photo:first-child { grid-column: span 2; aspect-ratio: 16/10; } }

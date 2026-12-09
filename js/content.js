@@ -15,14 +15,18 @@ window.SITE = {
    Put the files in assets/img/ or assets/video/ and list them here.
    size: "" | "wide" | "tall"                                           */
 window.GALLERY = [
-  { src: "assets/img/catamaran.jpg", size: "wide" },
-  { src: "assets/img/catamarans.jpg", size: "tall" },
-  { src: "assets/img/horse-2.jpg" },
-  { src: "assets/img/cliff-boat.jpg" },
-  { src: "assets/img/aperitivo.jpg", size: "wide" },
-  { src: "assets/img/act-horse.jpg", size: "tall" },
-  { src: "assets/img/cliffs.jpg" },
-  { src: "assets/img/act-quad.jpg" }
+  { src: "assets/img/sailing-ship.jpg", size: "wide" },
+  { src: "assets/img/wooden-boat.jpg", size: "tall" },
+  { src: "assets/img/yacht-aerial.jpg" },
+  { src: "assets/img/fruit-table.jpg", size: "tall" },
+  { src: "assets/img/rocks-aerial.jpg", size: "wide" },
+  { src: "assets/img/deck-table.jpg" },
+  { src: "assets/img/sup-kayak.jpg", size: "wide" },
+  { src: "assets/img/sailboat-aerial.jpg" },
+  { src: "assets/img/island-aerial.jpg", size: "wide" },
+  { src: "assets/img/catamarans.jpg" },
+  { src: "assets/img/bay-aerial.jpg", size: "wide" },
+  { src: "assets/img/horse-2.jpg" }
   // Videos: { src: "assets/video/name.mp4", size: "tall" }
 ];
 
