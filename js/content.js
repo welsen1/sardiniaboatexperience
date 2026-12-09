@@ -15,31 +15,44 @@ window.SITE = {
    Put the files in assets/img/ or assets/video/ and list them here.
    size: "" | "wide" | "tall"                                           */
 window.GALLERY = [
-  { src: "assets/img/sailing-ship.jpg", size: "wide" },
+  { src: "assets/img/dolphins.jpg", size: "wide" },
+  { src: "assets/img/cat-crew.jpg", size: "tall" },
+  { src: "assets/img/sailing-ship.jpg" },
+  { src: "assets/img/cook-table.jpg", size: "wide" },
   { src: "assets/img/wooden-boat.jpg", size: "tall" },
+  { src: "assets/img/rib-aerial.jpg", size: "wide" },
+  { src: "assets/img/pasta-clams.jpg" },
   { src: "assets/img/yacht-aerial.jpg" },
+  { src: "assets/img/clear-water.jpg", size: "wide" },
+  { src: "assets/img/cook-room.jpg" },
+  { src: "assets/img/cat-bay.jpg", size: "wide" },
   { src: "assets/img/fruit-table.jpg", size: "tall" },
+  { src: "assets/img/dolphin-island.jpg" },
+  { src: "assets/img/cat-bow.jpg" },
   { src: "assets/img/rocks-aerial.jpg", size: "wide" },
+  { src: "assets/img/cook-bread.jpg", size: "tall" },
   { src: "assets/img/deck-table.jpg" },
   { src: "assets/img/sup-kayak.jpg", size: "wide" },
-  { src: "assets/img/sailboat-aerial.jpg" },
+  { src: "assets/img/cat-lagoon.jpg" },
   { src: "assets/img/island-aerial.jpg", size: "wide" },
-  { src: "assets/img/catamarans.jpg" },
-  { src: "assets/img/bay-aerial.jpg", size: "wide" },
-  { src: "assets/img/horse-2.jpg" },
-  { src: "assets/img/powercat-beach.jpg", size: "tall" },
-  { src: "assets/img/cat-sail.jpg", size: "tall" },
+  { src: "assets/img/cat-aperitivo.jpg" },
+  { src: "assets/img/cook-bruschetta.jpg", size: "tall" },
+  { src: "assets/img/sailboat-aerial.jpg" },
   { src: "assets/img/cook-malloreddus.jpg" },
   { src: "assets/img/cat-platter.jpg", size: "wide" },
+  { src: "assets/img/catamarans.jpg", size: "tall" },
+  { src: "assets/img/powercat-beach.jpg" },
   { src: "assets/img/cook-tiramisu.jpg" },
-  { src: "assets/img/cook-house.jpg" },
-  { src: "assets/img/catamaran.jpg", size: "wide" },
-  { src: "assets/img/cook-table.jpg", size: "wide" },
-  { src: "assets/img/cook-bruschetta.jpg", size: "tall" },
-  { src: "assets/img/cat-jump.jpg" },
+  { src: "assets/img/bay-aerial.jpg", size: "wide" },
+  { src: "assets/img/cat-sup.jpg" },
+  { src: "assets/img/horse-2.jpg" },
   { src: "assets/img/cook-gnocchetti.jpg" },
-  { src: "assets/img/sailboat.jpg", size: "wide" },
-  { src: "assets/img/cook-antipasti.jpg" }
+  { src: "assets/img/cat-sail.jpg", size: "tall" },
+  { src: "assets/img/catamaran.jpg", size: "wide" },
+  { src: "assets/img/cook-house.jpg" },
+  { src: "assets/img/cat-jump.jpg", size: "wide" },
+  { src: "assets/img/cook-antipasti.jpg" },
+  { src: "assets/img/sailboat.jpg", size: "wide" }
   // Videos: { src: "assets/video/name.mp4", size: "tall" }
 ];
 
@@ -55,6 +68,7 @@ window.REVIEWS = [
    English is written directly in index.html.                          */
 window.I18N = {
   en: {
+    "gal.more": "Show more photos",
     "about.badge2": "recommended",
     "hero.eyebrow": "Live Sardinia, feel the experience",
     "land.eyebrow": "Beyond the boat",
@@ -72,6 +86,7 @@ window.I18N = {
     "cat.cta": "Ask for your catamaran day", "cat.opt": "Catamaran tour"
   },
   de: {
+    "gal.more": "Mehr Fotos anzeigen",
     "about.p3": "Über die Jahre haben wir die besten Bootstouren und Aktivitäten auf Sardinien ausgewählt. Viele Gäste kommen jedes Jahr wieder und folgen unseren Empfehlungen für die schönsten Erlebnisse ihres Urlaubs.",
     "rev.sum": "unserer Gäste empfehlen uns – basierend auf 37 Bewertungen auf Facebook.",
     "con.base": "Mit Sitz in Olbia · Erlebnisse auf der ganzen Insel",
@@ -125,6 +140,7 @@ window.I18N = {
     "foot.imprint": "Impressum", "foot.privacy": "Datenschutz"
   },
   it: {
+    "gal.more": "Mostra altre foto",
     "about.p3": "Negli anni abbiamo selezionato i migliori tour in barca e le migliori attività in Sardegna. Molti clienti ci scelgono ogni anno e seguono i nostri consigli per le attività più belle della loro vacanza.",
     "rev.sum": "dei nostri ospiti ci consiglia – su 37 recensioni su Facebook.",
     "con.base": "Con sede a Olbia · esperienze in tutta la Sardegna",

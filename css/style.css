@@ -317,3 +317,6 @@ p { margin: 0 0 1em; }
 .cat__strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 48px; }
 .cat__ph { aspect-ratio: 1; border-radius: var(--radius); background-size: cover; background-position: center; box-shadow: 0 14px 30px -20px rgba(11,57,84,.6); }
 @media (max-width: 860px) { .cat__strip { grid-template-columns: 1fr 1fr; } }
+
+.gallery__item[hidden] { display: none; }
+.gallery__more { text-align: center; margin-top: 32px; }

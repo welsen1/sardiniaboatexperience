@@ -91,7 +91,7 @@
 
   /* ---------- gallery ---------- */
   const grid = $("#galleryGrid");
-  (window.GALLERY || []).forEach((item) => {
+  (window.GALLERY || []).forEach((item, idx) => {
     const isVideo = /\.(mp4|webm|mov)$/i.test(item.src);
     const box = document.createElement("div");
     box.className = "gallery__item" + (item.size ? " gallery__item--" + item.size : "");
@@ -107,12 +107,17 @@
       box.append(media, play);
     } else {
       media.alt = "";
+      media.loading = "lazy";
       media.onerror = () => box.classList.add("is-missing");
       box.append(media);
     }
     box.addEventListener("click", () => openLightbox(item.src, isVideo));
+    if (idx >= 14) box.hidden = true;
     grid.append(box);
   });
+  const more = $("#galleryMore");
+  if ((window.GALLERY || []).length <= 14) more.parentElement.remove();
+  else more.addEventListener("click", () => { $$(".gallery__item[hidden]").forEach((b) => (b.hidden = false)); more.parentElement.remove(); });
 
   const lb = document.createElement("div");
   lb.className = "lightbox";
