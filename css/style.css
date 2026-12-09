@@ -73,7 +73,9 @@ p { margin: 0 0 1em; }
 }
 .nav.is-scrolled { background: rgba(251, 246, 238, .92); backdrop-filter: blur(14px); padding: 10px 0; color: var(--ink); box-shadow: 0 6px 30px -18px rgba(0,0,0,.4); }
 .nav__inner { display: flex; align-items: center; gap: 28px; }
-.logo { font-family: var(--serif); font-weight: 700; font-size: 1.35rem; text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
+.logo { font-family: var(--serif); font-weight: 700; font-size: 1.35rem; text-decoration: none; display: flex; align-items: center; gap: 12px; line-height: 1; }
+.logo img { width: 46px; height: 46px; border-radius: 50%; box-shadow: 0 4px 14px -4px rgba(0,0,0,.4); }
+.logo__text { display: flex; flex-direction: column; }
 .logo span { font-family: var(--sans); font-size: .68rem; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; opacity: .8; margin-top: 4px; }
 .logo--light { color: #fff; }
 .nav__links { display: flex; align-items: center; gap: 28px; margin-left: auto; }
@@ -123,8 +125,9 @@ p { margin: 0 0 1em; }
 .photo__label { position: absolute; left: 12px; bottom: 10px; font: 500 .72rem var(--sans); color: rgba(255,255,255,.75); background: rgba(0,0,0,.18); padding: 3px 8px; border-radius: 6px; }
 .has-img .photo__label { display: none; }
 
-/* Experiences */
-.experiences { background: #fff; border-radius: 48px 48px 0 0; }
+/* Land activities */
+.land { background: var(--sand-2); }
+.land .card, .land .card__body { background: #fff; }
 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 .card { background: var(--sand); border-radius: var(--radius); overflow: hidden; transition: transform .35s, box-shadow .35s; }
 .card:hover { transform: translateY(-8px); box-shadow: var(--shadow); }
@@ -133,14 +136,51 @@ p { margin: 0 0 1em; }
 .card__body { padding: 22px 22px 26px; position: relative; background: var(--sand); }
 .card__body p { color: var(--muted); font-size: .95rem; margin: 0; }
 
+.card__img--icon { aspect-ratio: 4/5; display: grid; place-items: center; font-size: 4.5rem; background: linear-gradient(160deg, var(--turq-soft), #bfe7e3); }
+
+/* Tour */
+.tour { background: #fff; border-radius: 48px 48px 0 0; }
+.tour__grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(32px, 5vw, 70px); align-items: start; }
+.route { list-style: none; margin: 0; padding: 0; position: relative; }
+.route::before { content: ""; position: absolute; left: 13px; top: 14px; bottom: 30px; border-left: 2px dashed var(--turq); }
+.route li { position: relative; display: flex; gap: 22px; padding-bottom: 30px; }
+.route__dot { flex: none; position: relative; z-index: 1; width: 28px; height: 28px; border-radius: 50%; background: #fff; border: 3px solid var(--turq); margin-top: 2px; }
+.route__start .route__dot { background: var(--coral); border-color: var(--coral); box-shadow: 0 0 0 6px rgba(255,122,89,.18); }
+.route h3 { margin-bottom: .2em; }
+.route p { color: var(--muted); margin: 0; }
+.tour__side { display: grid; gap: 22px; }
+.info { background: var(--sand); border-radius: var(--radius); padding: 30px; }
+.info--dark { background: var(--sea); color: #fff; }
+.info--dark h3 { color: #fff; }
+.checks--small { margin-top: 10px; gap: 10px; }
+.checks--small li::before { width: 22px; height: 22px; font-size: .7rem; }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 10px 20px; margin: 10px 0 0; }
+.facts dt { font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; opacity: .65; padding-top: 3px; }
+.facts dd { margin: 0; font-weight: 500; }
+
+/* Boats */
+.boats { background: #fff; padding-top: 0; }
+.boats__row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+.boat { text-align: center; }
+.boat__img { aspect-ratio: 9/10; border-radius: var(--radius); background-size: cover; background-position: center; margin-bottom: 16px; box-shadow: 0 14px 30px -20px rgba(11,57,84,.6); transition: transform .35s; }
+.boat:hover .boat__img { transform: translateY(-6px); }
+.boat h3 { font-size: 1.1rem; margin-bottom: .15em; }
+.boat p { color: var(--muted); font-size: .92rem; margin: 0; }
+
+/* Contact list */
+.contact__list { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 12px; }
+.contact__list a { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 600; font-size: 1.05rem; }
+.contact__list .ic { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.14); font-size: 1.1rem; }
+
 /* Steps */
-.steps { background: #fff; padding-top: 0; }
+.steps { background: var(--sand); }
 .steps__list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; counter-reset: s; }
 .steps__list li { background: linear-gradient(160deg, var(--turq-soft), #fff 70%); border-radius: var(--radius); padding: 36px 30px; }
 .steps__list span { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; background: var(--sea); color: #fff; font-family: var(--serif); font-size: 1.4rem; margin-bottom: 22px; }
 .steps__list p { color: var(--muted); margin: 0; }
 
 /* Gallery */
+.gallery { background: #fff; }
 .gallery__grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; grid-auto-flow: dense; gap: 16px; }
 .gallery__item { position: relative; border-radius: 18px; overflow: hidden; background: var(--ph); cursor: zoom-in; }
 .gallery__item img, .gallery__item video { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
@@ -210,6 +250,7 @@ p { margin: 0 0 1em; }
 /* Responsive */
 @media (max-width: 1024px) {
   .cards { grid-template-columns: repeat(2, 1fr); }
+  .boats__row { grid-template-columns: repeat(3, 1fr); }
   .gallery__grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 860px) {
@@ -226,7 +267,8 @@ p { margin: 0 0 1em; }
   .nav.menu-open { color: #fff; }
   .nav.menu-open .nav__toggle span:first-child { transform: translateY(4px) rotate(45deg); }
   .nav.menu-open .nav__toggle span:last-child { transform: translateY(-4px) rotate(-45deg); }
-  .about__grid, .contact__grid { grid-template-columns: 1fr; }
+  .about__grid, .contact__grid, .tour__grid { grid-template-columns: 1fr; }
+  .boats__row { grid-template-columns: repeat(2, 1fr); }
   .about__media { min-height: 420px; }
   .steps__list, .reviews__track { grid-template-columns: 1fr; }
   .gallery__grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 170px; }

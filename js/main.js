@@ -39,11 +39,23 @@
 
   /* ---------- contact links ---------- */
   const wa = (text) => SITE.whatsapp ? `https://wa.me/${SITE.whatsapp}${text ? "?text=" + encodeURIComponent(text) : ""}` : "#contact";
-  $("#waLink").href = wa();
   $("#waFloat").href = wa();
-  $("#mailLink").href = SITE.email ? `mailto:${SITE.email}` : "#contact";
-  $("#fbLink").href = SITE.facebook || "#";
-  if (!SITE.whatsapp) { $("#waFloat").removeAttribute("target"); $("#waLink").removeAttribute("target"); }
+  const fmt = (n) => "+" + n.replace(/^(\d{2})(\d{3})(\d{3})(\d+)$/, "$1 $2 $3 $4");
+  const items = [];
+  if (SITE.whatsapp) items.push(["💬", `https://wa.me/${SITE.whatsapp}`, fmt(SITE.whatsapp)]);
+  if (SITE.whatsapp2) items.push(["💬", `https://wa.me/${SITE.whatsapp2}`, fmt(SITE.whatsapp2)]);
+  if (SITE.email) items.push(["✉️", `mailto:${SITE.email}`, SITE.email]);
+  if (SITE.facebook) items.push(["👍", SITE.facebook, "Facebook"]);
+  items.forEach(([ic, href, label]) => {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = href;
+    if (!href.startsWith("mailto")) { a.target = "_blank"; a.rel = "noopener"; }
+    a.innerHTML = `<span class="ic">${ic}</span><span></span>`;
+    a.lastChild.textContent = label;
+    li.append(a);
+    $("#contactList").append(li);
+  });
 
   let via = "whatsapp";
   $$("#contactForm [data-via]").forEach((b) => b.addEventListener("click", () => { via = b.dataset.via; }));
@@ -95,7 +107,6 @@
       box.append(media, play);
     } else {
       media.alt = "";
-      media.loading = "lazy";
       media.onerror = () => box.classList.add("is-missing");
       box.append(media);
     }
