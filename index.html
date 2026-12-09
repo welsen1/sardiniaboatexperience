@@ -20,7 +20,7 @@
   <div class="container nav__inner">
     <a href="#top" class="logo"><img src="assets/img/logo.png" alt=""><span class="logo__text">Sardinia<span>Boat Experience</span></span></a>
     <nav class="nav__links" id="navLinks">
-      <a href="#tour" data-i18n="nav.tour">Boat tour</a>
+      <a href="#trips" data-i18n="nav.tour">Boat trips</a>
       <a href="#boats" data-i18n="nav.boats">Boats</a>
       <a href="#land" data-i18n="nav.land">Activities</a>
       <a href="#gallery" data-i18n="nav.gallery">Impressions</a>
@@ -62,7 +62,7 @@
         <p class="eyebrow" data-i18n="about.eyebrow">Ask the locals</p>
         <h2 data-i18n="about.title">A small team of islanders – with the best connections.</h2>
         <p data-i18n="about.p1">We were born and raised on Sardinia. We know how hard it can be to find a truly authentic, beautiful experience when the island is full of visitors.</p>
-        <p data-i18n="about.p2">That's why we work with hand-picked local partners – skippers, cooks, winemakers and guides we have known for years. Book directly with a local company and discover Sardinia with people who truly know and love it.</p>
+        <p data-i18n="about.p2">That's why we work with different trusted captains and crews – and often one of us is on board too. For everything on land we rely on hand-picked local partners: cooks, winemakers and guides we have known for years.</p>
         <p data-i18n="about.p3">Over the years, we have selected the best boat tours and activities in Sardinia. Many clients choose us every year and follow our recommendations for the best activities during their vacation.</p>
         <ul class="checks">
           <li data-i18n="about.c1">Secret spots, away from the crowds</li>
@@ -71,8 +71,8 @@
         </ul>
       </div>
       <div class="about__media reveal">
-        <div class="photo photo--tall" style="background-image:url('assets/img/seafood-table.jpg'),var(--ph)"></div>
-        <div class="photo photo--small" style="background-image:url('assets/img/prosecco.jpg'),var(--ph)"></div>
+        <div class="photo photo--tall" style="background-image:url('assets/img/team-helm.jpg'),var(--ph);background-position:60% center"></div>
+        <div class="photo photo--small" style="background-image:url('assets/img/team-rib.jpg'),var(--ph)"></div>
         <div class="badge">
           <strong>100%</strong>
           <span data-i18n="about.badge2">recommended</span>
@@ -100,11 +100,33 @@
     </div>
   </section>
 
+  <!-- TRIPS -->
+  <section class="section trips" id="trips">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow" data-i18n="trips.eyebrow">Boat trips all around Sardinia</p>
+        <h2 data-i18n="trips.title">Every trip is planned individually – just for you.</h2>
+        <p class="muted" data-i18n="trips.lead">From the Gulf of Orosei to La Maddalena and Tavolara, and even across to Corsica: we plan your trip together with you and tailor it to your wishes, your group and your pace.</p>
+        <ul class="trips__chips">
+          <li data-i18n="trips.c1">Planned together with you</li>
+          <li data-i18n="trips.c2">Different captains & crews</li>
+          <li data-i18n="trips.c3">Often with one of us on board</li>
+        </ul>
+      </div>
+      <div class="exp__grid trips__grid">
+        <a class="exp__tile reveal" href="#contact" style="background-image:url('assets/img/tour-boat-cliffs.jpg'),var(--ph)"><span data-i18n="trips.d1">Gulf of Orosei</span></a>
+        <a class="exp__tile reveal" href="#contact" style="background-image:url('assets/img/granite-bay.jpg'),var(--ph)"><span data-i18n="trips.d2">La Maddalena</span></a>
+        <a class="exp__tile reveal" href="#contact" style="background-image:url('assets/img/tavolara.jpg'),var(--ph)"><span data-i18n="trips.d3">Tavolara</span></a>
+        <a class="exp__tile reveal" href="#contact" style="background-image:url('assets/img/citadel-boat.jpg'),var(--ph)"><span data-i18n="trips.d4">Corsica</span></a>
+      </div>
+    </div>
+  </section>
+
   <!-- TOUR -->
   <section class="section tour" id="tour">
     <div class="container">
       <div class="section__head reveal">
-        <p class="eyebrow" data-i18n="tour.eyebrow">Our signature day</p>
+        <p class="eyebrow" data-i18n="tour.eyebrow">Example: our signature day</p>
         <h2 data-i18n="tour.title">An unforgettable boat day in the Gulf of Orosei.</h2>
         <p class="muted" data-i18n="tour.lead">Hidden coves, crystal clear water and breathtaking cliffs. Swim, snorkel, take photos and relax in paradise.</p>
       </div>
@@ -229,7 +251,7 @@
       </div>
       <ol class="steps__list">
         <li class="reveal"><span>1</span><h3 data-i18n="steps.1.t">Tell us your wishes</h3><p data-i18n="steps.1.d">Dates, group size, what you love – a quick WhatsApp message is enough.</p></li>
-        <li class="reveal"><span>2</span><h3 data-i18n="steps.2.t">We plan everything</h3><p data-i18n="steps.2.d">We pick the right boat, route and partners and send you a personal proposal.</p></li>
+        <li class="reveal"><span>2</span><h3 data-i18n="steps.2.t">We plan everything</h3><p data-i18n="steps.2.d">We pick the right boat, captain, route and partners and send you a personal proposal.</p></li>
         <li class="reveal"><span>3</span><h3 data-i18n="steps.3.t">You enjoy Sardinia</h3><p data-i18n="steps.3.d">Step on board and experience the island like a local.</p></li>
       </ol>
     </div>
@@ -285,7 +307,9 @@
           <label><span data-i18n="form.guests">Guests</span><input name="guests" type="number" min="1" value="2"></label>
           <label><span data-i18n="form.type">Experience</span>
             <select name="type">
+              <option data-i18n="form.o0">Individual boat trip</option>
               <option data-i18n="form.o1">Boat tour Gulf of Orosei</option>
+              <option data-i18n="form.oc">Trip to Corsica</option>
               <option data-i18n="land.1.t">Cooking class</option>
               <option data-i18n="land.2.t">Private vineyard tours</option>
               <option data-i18n="land.3.t">Horse riding</option>

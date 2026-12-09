@@ -329,3 +329,11 @@ p { margin: 0 0 1em; }
 .exp__tile span::after { content: " →"; opacity: .8; }
 .exp__tile:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(11,57,84,.2); }
 @media (max-width: 860px) { .exp__grid { grid-template-columns: 1fr 1fr; gap: 12px; } .exp__tile span { font-size: 1.05rem; padding: 14px; } }
+
+/* TRIPS --------------------------------------------------------------- */
+.trips__chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 22px 0 0; }
+.trips__chips li { background: var(--turq-soft, #dff4f2); color: var(--sea); font-weight: 600; font-size: .92rem; padding: 8px 16px; border-radius: 999px; }
+.trips__chips li::before { content: "✓ "; color: var(--turq); }
+.trips__grid { grid-template-columns: repeat(4, 1fr); }
+.trips__grid .exp__tile { aspect-ratio: 3/4; }
+@media (max-width: 860px) { .trips__grid { grid-template-columns: 1fr 1fr; } }
