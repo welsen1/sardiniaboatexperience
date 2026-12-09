@@ -96,7 +96,7 @@ p { margin: 0 0 1em; }
   background: url("../assets/img/hero.jpg") center/cover, var(--ph);
 }
 .hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.hero__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,30,45,.45) 0%, rgba(6,30,45,.15) 40%, rgba(6,30,45,.55) 100%); }
+.hero__shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6,30,45,.72) 0%, rgba(6,30,45,.35) 50%, rgba(6,30,45,0) 75%), linear-gradient(180deg, rgba(6,30,45,.4) 0%, rgba(6,30,45,0) 30%, rgba(6,30,45,.35) 100%); }
 .hero__content { position: relative; z-index: 2; max-width: 760px; margin-left: 4%; padding-top: 80px; }
 .hero h1 { font-size: clamp(2.8rem, 7vw, 5.4rem); color: #fff; margin-bottom: .35em; }
 .hero__lead { font-size: clamp(1.05rem, 1.6vw, 1.3rem); max-width: 600px; opacity: .95; margin-bottom: 36px; }
@@ -280,3 +280,20 @@ p { margin: 0 0 1em; }
   .hero__content { margin-left: 0; }
   .hero__scroll { display: none; }
 }
+
+/* Activities: 3 columns + location chips */
+.cards--3 { grid-template-columns: repeat(3, 1fr); }
+.cards--3 .card__img { aspect-ratio: 4/3; }
+.locs { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.locs:empty { display: none; }
+.locs li { font-size: .75rem; font-weight: 600; color: var(--sea-2); background: var(--turq-soft); padding: 4px 10px; border-radius: 99px; }
+.locs li::before { content: "📍 "; }
+
+/* Catamaran feature */
+.cat { position: relative; background: #fff; padding: 40px 0 120px; }
+.cat__img { height: clamp(320px, 48vw, 620px); width: min(1300px, 96%); margin: 0 auto; border-radius: 36px; background-size: cover; background-position: center; }
+.cat__inner { position: relative; margin-top: -140px; display: flex; justify-content: flex-end; }
+.cat__box { background: #fff; border-radius: 28px; padding: clamp(28px, 4vw, 48px); max-width: 520px; box-shadow: var(--shadow); }
+.cat__box p { color: var(--muted); }
+@media (max-width: 1024px) { .cards--3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .cards--3 { grid-template-columns: 1fr; } .cat__inner { margin-top: -60px; } }

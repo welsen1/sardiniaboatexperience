@@ -10,7 +10,7 @@
   $$("[data-i18n-ph]").forEach((el) => { original[el.dataset.i18nPh] = el.placeholder; });
   original["rev.empty"] = "Reviews from our guests will appear here soon.";
 
-  const t = (key) => (lang !== "en" && window.I18N[lang] && window.I18N[lang][key]) || original[key] || key;
+  const t = (key) => (window.I18N[lang] && window.I18N[lang][key]) || (window.I18N.en && window.I18N.en[key]) || original[key] || key;
 
   function setLang(l) {
     lang = l;

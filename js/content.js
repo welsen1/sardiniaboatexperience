@@ -15,14 +15,14 @@ window.SITE = {
    Put the files in assets/img/ or assets/video/ and list them here.
    size: "" | "wide" | "tall"                                           */
 window.GALLERY = [
-  { src: "assets/img/hero.jpg", size: "wide" },
+  { src: "assets/img/catamaran.jpg", size: "wide" },
   { src: "assets/img/catamarans.jpg", size: "tall" },
   { src: "assets/img/horse-2.jpg" },
-  { src: "assets/img/cliffs.jpg" },
+  { src: "assets/img/cliff-boat.jpg" },
   { src: "assets/img/aperitivo.jpg", size: "wide" },
-  { src: "assets/img/horse-1.jpg", size: "tall" },
-  { src: "assets/img/wine-sea.jpg" },
-  { src: "assets/img/quad-1.jpg" }
+  { src: "assets/img/act-horse.jpg", size: "tall" },
+  { src: "assets/img/cliffs.jpg" },
+  { src: "assets/img/act-quad.jpg" }
   // Videos: { src: "assets/video/name.mp4", size: "tall" }
 ];
 
@@ -37,7 +37,29 @@ window.REVIEWS = [
 /* 4) TRANSLATIONS -----------------------------------------------------
    English is written directly in index.html.                          */
 window.I18N = {
+  en: {
+    "hero.eyebrow": "Live Sardinia, feel the experience",
+    "land.eyebrow": "Beyond the boat",
+    "land.title": "Sardinia is so much more than beaches.",
+    "land.lead": "Authentic experiences between crystal-clear sea, unspoiled nature and local traditions – all around the island. Choose your adventure!",
+    "land.1.t": "Cooking class", "land.1.d": "Learn the secrets of Sardinian cuisine and prepare typical dishes using local ingredients.",
+    "land.2.t": "Private vineyard tours", "land.2.d": "Visit local wineries with us and taste the wines of the island where they are made.",
+    "land.3.t": "Horse riding", "land.3.d": "Explore breathtaking landscapes on horseback, between sea, nature and panoramic trails.",
+    "land.4.t": "Quad tour", "land.4.d": "Adventure and adrenaline discovering Sardinia's wildest and most spectacular corners.",
+    "land.5.t": "Discovering natural pools", "land.5.d": "Relax and be enchanted by the most beautiful natural pools in Ogliastra.",
+    "land.6.t": "Tour 4x4", "land.6.d": "Explore the most authentic Sardinia on comfortable 4x4 vehicles, through mountains, beaches and unique landscapes.",
+    "cat.eyebrow": "Catamaran tour specialists",
+    "cat.title": "Sail to the most beautiful islands of Sardinia.",
+    "cat.d": "A private catamaran day: anchor in turquoise bays, jump into the sea, snorkel and enjoy local flavours while surrounded by the sea.",
+    "cat.cta": "Ask for your catamaran day", "cat.opt": "Catamaran tour"
+  },
   de: {
+    "hero.eyebrow": "Live Sardinia, feel the experience",
+    "land.5.t": "Natürliche Pools entdecken", "land.5.d": "Entspannen und staunen an den schönsten natürlichen Wasserbecken der Ogliastra.",
+    "land.6.t": "4x4-Tour", "land.6.d": "Das ursprünglichste Sardinien im komfortablen Geländewagen entdecken – durch Berge, an Strände und einzigartige Landschaften.",
+    "cat.eyebrow": "Katamaran-Spezialisten", "cat.title": "Segle zu den schönsten Inseln Sardiniens.",
+    "cat.d": "Ein privater Tag auf dem Katamaran: in türkisfarbenen Buchten ankern, ins Meer springen, schnorcheln und lokale Köstlichkeiten mitten auf dem Meer genießen.",
+    "cat.cta": "Katamaran-Tag anfragen", "cat.opt": "Katamaran-Tour",
     "nav.tour": "Bootstour", "nav.boats": "Boote", "nav.land": "Aktivitäten", "nav.gallery": "Eindrücke", "nav.contact": "Jetzt buchen",
     "hero.eyebrow": "Bootstour-Spezialisten · Golf von Orosei",
     "hero.title": "Sardinien, so wie wir es kennen.",
@@ -63,11 +85,11 @@ window.I18N = {
     "boats.lead": "Geräumig und komfortabel, mit festem Sonnendach – Aperitivo und Getränke sind immer inklusive.",
     "boats.12": "Bis zu 12 Gäste", "boats.45": "Bis zu 45 Gäste",
     "land.eyebrow": "Mehr als Boot", "land.title": "Sardinien ist so viel mehr als Strände.",
-    "land.lead": "Schlechtes Wetter, Saisonende – oder einfach neugierig? Mit unseren Partnern entdeckst du die Insel von einer ganz neuen Seite.",
-    "land.1.t": "Kochkurs", "land.1.d": "Lerne die Geheimnisse der sardischen Küche und koche traditionelle Gerichte mit Einheimischen.",
-    "land.2.t": "Private Weingut-Touren", "land.2.d": "Besuche lokale Weingüter und probiere die Weine der Insel dort, wo sie entstehen.",
-    "land.3.t": "Ausritte", "land.3.d": "Reite an wilden Stränden entlang und durch mediterrane Pinienwälder.",
-    "land.4.t": "Quad-Tour", "land.4.d": "Offroad-Abenteuer durch das Hinterland und seine spektakulären Landschaften.",
+    "land.lead": "Authentische Erlebnisse zwischen kristallklarem Meer, unberührter Natur und lokalen Traditionen – auf der ganzen Insel. Wähle dein Abenteuer!",
+    "land.1.t": "Kochkurs", "land.1.d": "Lerne die Geheimnisse der sardischen Küche kennen und bereite typische Gerichte mit lokalen Zutaten zu.",
+    "land.2.t": "Private Weingut-Touren", "land.2.d": "Besuche mit uns lokale Weingüter und probiere die Weine der Insel dort, wo sie entstehen.",
+    "land.3.t": "Ausritte", "land.3.d": "Atemberaubende Landschaften hoch zu Ross – zwischen Meer, Natur und Panoramawegen.",
+    "land.4.t": "Quad-Tour", "land.4.d": "Abenteuer und Adrenalin in den wildesten und spektakulärsten Ecken Sardiniens.",
     "steps.eyebrow": "So funktioniert's", "steps.title": "In drei Schritten zu deinem perfekten Tag.",
     "steps.1.t": "Erzähl uns deine Wünsche", "steps.1.d": "Reisedaten, Gruppengröße, was du liebst – eine kurze WhatsApp genügt.",
     "steps.2.t": "Wir planen alles", "steps.2.d": "Wir wählen das passende Boot, die Route und die Partner aus und schicken dir ein persönliches Angebot.",
@@ -81,6 +103,12 @@ window.I18N = {
     "foot.imprint": "Impressum", "foot.privacy": "Datenschutz"
   },
   it: {
+    "hero.eyebrow": "Live Sardinia, feel the experience",
+    "land.5.t": "Alla scoperta delle piscine naturali", "land.5.d": "Rilassati e lasciati incantare dalle più belle piscine naturali dell'Ogliastra.",
+    "land.6.t": "Tour in 4x4", "land.6.d": "Scopri la Sardegna più autentica a bordo di comodi fuoristrada, tra montagne, spiagge e paesaggi unici.",
+    "cat.eyebrow": "Specialisti in tour in catamarano", "cat.title": "Naviga verso le isole più belle della Sardegna.",
+    "cat.d": "Una giornata privata in catamarano: ancora in baie turchesi, tuffi, snorkeling e sapori locali circondati dal mare.",
+    "cat.cta": "Richiedi la tua giornata in catamarano", "cat.opt": "Tour in catamarano",
     "nav.tour": "Tour in barca", "nav.boats": "Barche", "nav.land": "Attività", "nav.gallery": "Impressioni", "nav.contact": "Prenota",
     "hero.eyebrow": "Specialisti in tour in barca · Golfo di Orosei",
     "hero.title": "La Sardegna, come la conosciamo noi.",
@@ -105,11 +133,11 @@ window.I18N = {
     "boats.lead": "Spaziose e comode, con tettoia fissa – aperitivo e bevande sempre inclusi.",
     "boats.12": "Fino a 12 ospiti", "boats.45": "Fino a 45 ospiti",
     "land.eyebrow": "Oltre la barca", "land.title": "La Sardegna è molto più delle sue spiagge.",
-    "land.lead": "Maltempo, fine stagione – o semplice curiosità? Con i nostri partner scopri l'isola da un lato completamente nuovo.",
-    "land.1.t": "Corso di cucina", "land.1.d": "Scopri i segreti della cucina sarda e prepara piatti tradizionali con la gente del posto.",
-    "land.2.t": "Tour privati in cantina", "land.2.d": "Visita le cantine locali e assaggia i vini dell'isola dove nascono.",
-    "land.3.t": "Passeggiate a cavallo", "land.3.d": "Cavalca lungo spiagge selvagge e pinete mediterranee.",
-    "land.4.t": "Esperienza in quad", "land.4.d": "Avventura fuoristrada nell'entroterra e nei suoi paesaggi spettacolari.",
+    "land.lead": "Esperienze autentiche tra mare cristallino, natura incontaminata e tradizioni locali – in tutta l'isola. Scegli la tua avventura!",
+    "land.1.t": "Corso di cucina", "land.1.d": "Scopri i segreti della cucina sarda e prepara piatti tipici con ingredienti locali.",
+    "land.2.t": "Tour privati in cantina", "land.2.d": "Visita con noi le cantine locali e assaggia i vini dell'isola dove nascono.",
+    "land.3.t": "Passeggiate a cavallo", "land.3.d": "Esplora paesaggi mozzafiato a cavallo, tra mare, natura e sentieri panoramici.",
+    "land.4.t": "Tour in quad", "land.4.d": "Avventura e adrenalina alla scoperta degli angoli più selvaggi e spettacolari della Sardegna.",
     "steps.eyebrow": "Come funziona", "steps.title": "Tre passi verso la tua giornata perfetta.",
     "steps.1.t": "Raccontaci i tuoi desideri", "steps.1.d": "Date, numero di persone, cosa ami – basta un breve messaggio WhatsApp.",
     "steps.2.t": "Organizziamo tutto", "steps.2.d": "Scegliamo la barca, il percorso e i partner giusti e ti inviamo una proposta personale.",
