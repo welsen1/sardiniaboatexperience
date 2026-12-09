@@ -137,13 +137,8 @@
     const track = $("#reviewsTrack");
     const list = window.REVIEWS || [];
     track.innerHTML = "";
-    if (!list.length) {
-      const empty = document.createElement("div");
-      empty.className = "review review--empty";
-      empty.textContent = t("rev.empty");
-      track.append(empty);
-      return;
-    }
+    track.hidden = !list.length;
+    if (!list.length) return;
     list.forEach((r) => {
       const card = document.createElement("figure");
       card.className = "review is-visible";

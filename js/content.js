@@ -38,6 +38,7 @@ window.REVIEWS = [
    English is written directly in index.html.                          */
 window.I18N = {
   en: {
+    "about.badge2": "recommended",
     "hero.eyebrow": "Live Sardinia, feel the experience",
     "land.eyebrow": "Beyond the boat",
     "land.title": "Sardinia is so much more than beaches.",
@@ -54,6 +55,10 @@ window.I18N = {
     "cat.cta": "Ask for your catamaran day", "cat.opt": "Catamaran tour"
   },
   de: {
+    "about.p3": "Über die Jahre haben wir die besten Bootstouren und Aktivitäten auf Sardinien ausgewählt. Viele Gäste kommen jedes Jahr wieder und folgen unseren Empfehlungen für die schönsten Erlebnisse ihres Urlaubs.",
+    "rev.sum": "unserer Gäste empfehlen uns – basierend auf 37 Bewertungen auf Facebook.",
+    "con.base": "Mit Sitz in Olbia · Erlebnisse auf der ganzen Insel",
+    "con.lang": "Wir sprechen Englisch, Italienisch und Spanisch",
     "hero.eyebrow": "Live Sardinia, feel the experience",
     "land.5.t": "Natürliche Pools entdecken", "land.5.d": "Entspannen und staunen an den schönsten natürlichen Wasserbecken der Ogliastra.",
     "land.6.t": "4x4-Tour", "land.6.d": "Das ursprünglichste Sardinien im komfortablen Geländewagen entdecken – durch Berge, an Strände und einzigartige Landschaften.",
@@ -70,7 +75,7 @@ window.I18N = {
     "about.p1": "Wir sind auf Sardinien geboren und aufgewachsen. Wir wissen, wie schwer es ist, bei so vielen Besuchern ein wirklich authentisches, wunderschönes Erlebnis zu finden.",
     "about.p2": "Deshalb arbeiten wir mit ausgewählten lokalen Partnern – Skippern, Köchen, Winzern und Guides, die wir seit Jahren kennen. Buche direkt bei einem lokalen Unternehmen und entdecke Sardinien mit Menschen, die die Insel wirklich kennen und lieben.",
     "about.c1": "Geheimtipps, fernab der Massen", "about.c2": "Nur vertrauenswürdige lokale Partner", "about.c3": "Alles organisiert – du genießt einfach",
-    "about.badge1": "100%", "about.badge2": "lokal",
+    "about.badge1": "100%", "about.badge2": "empfohlen",
     "tour.eyebrow": "Unser Highlight",
     "tour.title": "Ein unvergesslicher Bootstag im Golf von Orosei.",
     "tour.lead": "Versteckte Buchten, kristallklares Wasser und atemberaubende Klippen. Schwimmen, schnorcheln, fotografieren und im Paradies entspannen.",
@@ -103,6 +108,10 @@ window.I18N = {
     "foot.imprint": "Impressum", "foot.privacy": "Datenschutz"
   },
   it: {
+    "about.p3": "Negli anni abbiamo selezionato i migliori tour in barca e le migliori attività in Sardegna. Molti clienti ci scelgono ogni anno e seguono i nostri consigli per le attività più belle della loro vacanza.",
+    "rev.sum": "dei nostri ospiti ci consiglia – su 37 recensioni su Facebook.",
+    "con.base": "Con sede a Olbia · esperienze in tutta la Sardegna",
+    "con.lang": "Parliamo inglese, italiano e spagnolo",
     "hero.eyebrow": "Live Sardinia, feel the experience",
     "land.5.t": "Alla scoperta delle piscine naturali", "land.5.d": "Rilassati e lasciati incantare dalle più belle piscine naturali dell'Ogliastra.",
     "land.6.t": "Tour in 4x4", "land.6.d": "Scopri la Sardegna più autentica a bordo di comodi fuoristrada, tra montagne, spiagge e paesaggi unici.",
@@ -119,7 +128,7 @@ window.I18N = {
     "about.p1": "Siamo nati e cresciuti in Sardegna. Sappiamo quanto sia difficile vivere un'esperienza davvero autentica quando l'isola è piena di visitatori.",
     "about.p2": "Per questo collaboriamo con partner locali selezionati – skipper, cuochi, viticoltori e guide che conosciamo da anni. Prenota direttamente con un'azienda locale e scopri la Sardegna con chi la conosce e la ama davvero.",
     "about.c1": "Posti segreti, lontano dalla folla", "about.c2": "Solo partner locali di fiducia", "about.c3": "Tutto organizzato – tu ti godi il momento",
-    "about.badge1": "100%", "about.badge2": "locale",
+    "about.badge1": "100%", "about.badge2": "consigliati",
     "tour.eyebrow": "La nostra giornata", "tour.title": "Un'esperienza indimenticabile nel Golfo di Orosei.",
     "tour.lead": "Calette nascoste, acque cristalline e scogliere mozzafiato. Nuota, fai snorkeling, scatta foto e rilassati in paradiso.",
     "tour.s0.t": "Partenza: Porto di Arbatax",
