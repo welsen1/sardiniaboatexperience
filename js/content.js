@@ -33,7 +33,13 @@ window.GALLERY = [
   { src: "assets/img/cat-platter.jpg", size: "wide" },
   { src: "assets/img/cook-tiramisu.jpg" },
   { src: "assets/img/cook-house.jpg" },
-  { src: "assets/img/catamaran.jpg", size: "wide" }
+  { src: "assets/img/catamaran.jpg", size: "wide" },
+  { src: "assets/img/cook-table.jpg", size: "wide" },
+  { src: "assets/img/cook-bruschetta.jpg", size: "tall" },
+  { src: "assets/img/cat-jump.jpg" },
+  { src: "assets/img/cook-gnocchetti.jpg" },
+  { src: "assets/img/sailboat.jpg", size: "wide" },
+  { src: "assets/img/cook-antipasti.jpg" }
   // Videos: { src: "assets/video/name.mp4", size: "tall" }
 ];
 
