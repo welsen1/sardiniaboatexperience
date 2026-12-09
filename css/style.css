@@ -265,6 +265,7 @@ p { margin: 0 0 1em; }
   .nav__links.is-open { transform: none; visibility: visible; transition: transform .45s ease; }
   .nav.menu-open::before { opacity: 0; }
   .nav.menu-open .lang { background: rgba(255,255,255,.14); }
+  .nav.menu-open .nav__toggle, .nav.menu-open .logo { color: #fff; }
   .nav__links a:not(.btn) { font-size: 1.4rem; }
   .lang { margin-left: auto; position: relative; z-index: 2; }
   .nav__toggle { position: relative; z-index: 2; }
